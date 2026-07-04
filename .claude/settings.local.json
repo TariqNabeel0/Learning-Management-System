@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(wails build:*)",
+      "Bash(sudo rm:*)",
+      "Bash(rm:*)",
+      "Bash(ls:*)",
+      "Bash(wails dev:*)",
+      "Bash(npm run dev:*)",
+      "Bash(true)",
+      "Bash(rg:*)"
+    ],
+    "deny": []
+  }
+}

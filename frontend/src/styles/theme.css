@@ -1,0 +1,237 @@
+/* CSS Variables for theming */
+:root {
+  /* Light theme colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f0f2f5;
+  --bg-tertiary: #f9fafb;
+  --bg-card: rgba(255, 255, 255, 0.95);
+  --bg-sidebar: linear-gradient(180deg, #1a202c 0%, #2d3748 100%);
+  --bg-sidebar-hover: rgba(255, 255, 255, 0.1);
+  
+  --text-primary: #1a1a1a;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --text-muted: #9ca3af;
+  --text-inverse: #ffffff;
+  
+  --border-primary: #e5e7eb;
+  --border-secondary: #d1d5db;
+  
+  --accent-primary: #667eea;
+  --accent-secondary: #764ba2;
+  --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --accent-hover: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  
+  --shadow-sm: 0 2px 15px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.15);
+  --shadow-accent: 0 4px 15px rgba(102, 126, 234, 0.3);
+  
+  --status-success: #059669;
+  --status-warning: #d97706;
+  --status-error: #dc2626;
+  --status-info: #4f46e5;
+  
+  --bg-success: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  --bg-warning: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  --bg-error: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  --bg-info: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+}
+
+.dark {
+  /* Dark theme colors */
+  --bg-primary: #0f0f10;
+  --bg-secondary: #1a1a1c;
+  --bg-tertiary: #252528;
+  --bg-card: rgba(30, 30, 32, 0.95);
+  --bg-sidebar: linear-gradient(180deg, #1a1a1c 0%, #252528 100%);
+  --bg-sidebar-hover: rgba(255, 255, 255, 0.05);
+  
+  --text-primary: #f0f0f0;
+  --text-secondary: #b8b8b8;
+  --text-tertiary: #8a8a8a;
+  --text-muted: #6a6a6a;
+  --text-inverse: #1a1a1a;
+  
+  --border-primary: #2d2d30;
+  --border-secondary: #3a3a3d;
+  
+  --accent-primary: #7c8ff0;
+  --accent-secondary: #9b6dd1;
+  --accent-gradient: linear-gradient(135deg, #7c8ff0 0%, #9b6dd1 100%);
+  --accent-hover: linear-gradient(135deg, #9b6dd1 0%, #7c8ff0 100%);
+  
+  --shadow-sm: 0 2px 15px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+  --shadow-accent: 0 4px 15px rgba(124, 143, 240, 0.3);
+  
+  --status-success: #10b981;
+  --status-warning: #f59e0b;
+  --status-error: #ef4444;
+  --status-info: #6366f1;
+  
+  --bg-success: linear-gradient(135deg, #065f46 0%, #047857 100%);
+  --bg-warning: linear-gradient(135deg, #92400e 0%, #b45309 100%);
+  --bg-error: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
+  --bg-info: linear-gradient(135deg, #312e81 0%, #3730a3 100%);
+}
+
+/* Apply theme variables to elements */
+body {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Card backgrounds */
+.bg-white {
+  background-color: var(--bg-primary);
+}
+
+.bg-gray-50 {
+  background: var(--bg-secondary);
+}
+
+/* Text colors */
+.text-gray-900 {
+  color: var(--text-primary);
+}
+
+.text-gray-600 {
+  color: var(--text-secondary);
+}
+
+.text-gray-500 {
+  color: var(--text-tertiary);
+}
+
+.text-gray-400 {
+  color: var(--text-muted);
+}
+
+/* Border colors */
+.border-gray-200 {
+  border-color: var(--border-primary);
+}
+
+.border-gray-300 {
+  border-color: var(--border-secondary);
+}
+
+/* Shadow updates */
+.shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.shadow {
+  box-shadow: var(--shadow-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+}
+
+.hover\:shadow-lg:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Sidebar */
+.bg-gray-900 {
+  background: var(--bg-sidebar);
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.hover\:bg-gray-800:hover {
+  background-color: var(--bg-sidebar-hover);
+}
+
+/* Input styles */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-primary);
+  color: var(--text-primary);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+  background-color: var(--bg-primary);
+  border-color: var(--accent-primary);
+}
+
+/* Table styles */
+thead {
+  background: var(--bg-tertiary);
+}
+
+td {
+  border-top-color: var(--border-primary);
+}
+
+tbody tr:hover {
+  background-color: var(--bg-tertiary);
+}
+
+/* Status colors */
+.text-green-600 {
+  color: var(--status-success);
+}
+
+.text-yellow-600 {
+  color: var(--status-warning);
+}
+
+.text-red-600 {
+  color: var(--status-error);
+}
+
+.text-blue-600 {
+  color: var(--status-info);
+}
+
+/* Status backgrounds */
+.bg-green-100 {
+  background: var(--bg-success);
+  color: var(--status-success);
+}
+
+.bg-yellow-100 {
+  background: var(--bg-warning);
+  color: var(--status-warning);
+}
+
+.bg-blue-100 {
+  background: var(--bg-info);
+  color: var(--status-info);
+}
+
+/* Accent colors */
+.bg-blue-600 {
+  background: var(--accent-gradient);
+}
+
+.hover\:bg-blue-700:hover {
+  background: var(--accent-hover);
+}
+
+/* Scrollbar for dark mode */
+.dark ::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--accent-gradient);
+}
+
+/* Glass effect adjustment for dark mode */
+.dark .glass {
+  background: rgba(30, 30, 32, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
